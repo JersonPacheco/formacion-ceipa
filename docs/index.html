@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FORMACION – FORMACION CEIPA</title>
+  </head>
+  <body>
+    <h1>Centro de Formación</h1>
+    <p>Haz clic en el botón flotante abajo a la derecha para practicar con el asistente.</p>
+
+    <!-- Script del widget -->
+    <script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
+
+    <!-- Tu widget configurado -->
+    <vapi-widget
+      public-key="df5e1f28-38ec-48ec-b174-505fa97a71c0"
+      assistant-id="ff0d041f-c97a-4fe9-8b98-f56aa674c47c"
+      mode="voice"
+      theme="dark"
+      position="bottom-right"
+      size="compact"
+      radius="large"
+      main-label="Práctica con el Agente"
+      start-button-text="Iniciar voz"
+      end-button-text="Terminar"
+      empty-chat-message="¡Hola! ¿Listo para practicar?"
+      empty-voice-message="Haz clic para iniciar una conversación por voz"
+      require-consent="true"
+      terms-content="Al usar este widget aceptas que las conversaciones pueden ser grabadas con fines de entrenamiento."
+      local-storage-key="formacion_widget_consent"
+    ></vapi-widget>
+  </body>
+</html>
